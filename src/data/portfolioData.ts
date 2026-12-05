@@ -18,7 +18,7 @@ export const portfolioProjects: Project[] = [
 
   image: '/housing.jpg',
 
-  liveUrl: 'https://nestoray.vercel.app/',
+  liveUrl: 'https://nestoray.vercel.app',
   githubUrl: 'https://github.com/toufiq53/housingAndRoommateManagementPlatform',
 
   techStack: [
@@ -48,7 +48,7 @@ export const portfolioProjects: Project[] = [
     description: 'A robust API for managing library resources and operations.',
     fullDescription: 'A comprehensive backend API for library management system, featuring secure user authentication, detailed book and borrower management, transaction tracking, and administrative controls to streamline library operations.',
     image: 'https://images.unsplash.com/photo-1526285759904-71d1170ed2ac?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
-    liveUrl: 'https://library-management-backend-ih5s.onrender.com/docs',
+    liveUrl: 'https://libvero.vercel.app/',
     githubUrl: 'https://github.com/toufiq53/library-management-backend',
     techStack: ['FastAPI', 'SQLite', 'SQLAlchemy', 'JWT'],
     highlights: [

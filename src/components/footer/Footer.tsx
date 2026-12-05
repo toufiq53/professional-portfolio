@@ -88,7 +88,7 @@ export function Footer() {
                 shadow-[0_0_20px_-3px_rgba(0,245,255,0.4)]
               "
             >
-              T
+              TFIQ
             </span>
 
             <span
@@ -100,7 +100,7 @@ export function Footer() {
                 tracking-wide
               "
             >
-              Toufiq <span className="text-[#00f5ff]">.</span>
+              Toufiq
             </span>
           </div>
 

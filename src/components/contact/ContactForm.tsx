@@ -25,7 +25,7 @@ export function ContactForm() {
 
     try {
       await emailjs.send(
-        'service_yo3o99h',
+        'service_1wk90zs',
         'template_wotsd1i',
         {
           from_name: formData.name,

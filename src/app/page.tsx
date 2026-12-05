@@ -6,7 +6,7 @@ import { ToolkitSection } from '@/components/toolkit/ToolkitSection';
 import { PortfolioSection } from '@/components/portfolio/PortfolioSection';
 import { ContactSection } from '@/components/contact/ContactSection';
 import { Footer } from '@/components/footer/Footer';
-import { CustomCursor } from '@/components/ui/CustomCursor';
+// import { CustomCursor } from '@/components/ui/CustomCursor';
 
 export default function Home() {
   return (
@@ -16,7 +16,7 @@ export default function Home() {
 <div className="relative z-10">
 
 
-    <CustomCursor/>
+    {/* <CustomCursor/> */}
       {/* Main Header / Navigation */}
       <Navbar />
 

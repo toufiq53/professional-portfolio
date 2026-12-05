@@ -81,10 +81,10 @@ export function ContactSection() {
                 </span>
 
                 <a
-                  href="mailto:toufiq822553@gmail.com"
+                  href="mailto:toufiqtalukder53@gmail.com"
                   className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white hover:text-[#00f5ff] transition truncate block"
                 >
-                  toufiq822553@gmail.com
+                  toufiqtalukder53@gmail.com
                 </a>
               </div>
             </div>
@@ -133,7 +133,7 @@ export function ContactSection() {
             </a>
 
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/toufiq-talukder/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn Profile"
